@@ -34,7 +34,6 @@ web-time = { workspace = true }
 futures = { workspace = true }
 
 [dev-dependencies]
-luct-test = { version = "0.2.2", path = "../luct-test" }
 
 web-time = { workspace = true }
 chrono = { workspace = true }

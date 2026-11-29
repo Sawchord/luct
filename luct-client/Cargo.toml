@@ -13,7 +13,7 @@ keywords = { workspace = true }
 license = { workspace = true }
 
 [dependencies]
-luct-core = { version = "0.2.2", path = "../luct-core" }
+luct-core = { version = "0.2.3", path = "../luct-core" }
 
 reqwest = { workspace = true, optional = true }
 url = { workspace = true }
@@ -31,7 +31,7 @@ futures = { workspace = true }
 rustls-rustcrypto = { workspace = true }
 
 [dev-dependencies]
-luct-test = { version = "0.2.2", path = "../luct-test" }
+luct-test = { version = "0.2.3", path = "../luct-test" }
 
 tokio = { workspace = true, features = ["rt", "macros"] }
 
