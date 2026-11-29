@@ -1,3 +1,8 @@
+#![cfg_attr(
+    not(any(target_arch = "wasm32", target_arch = "wasm64")),
+    allow(dead_code, unused)
+)]
+
 use crate::{WebsocketStream, error::OtlspError};
 use hyper::{body::Body, client::conn::http1::Connection};
 use js_sys::{ArrayBuffer, JsString, Promise, Uint8Array};
@@ -16,10 +21,6 @@ use web_sys::{BinaryType, Blob, CloseEvent, MessageEvent, WebSocket};
 
 use super::async_stream::WsAsyncStream;
 
-#[cfg_attr(
-    not(any(target_arch = "wasm32", target_arch = "wasm64")),
-    allow(dead_code)
-)]
 #[derive(Debug, Clone)]
 pub struct BrowserWebsocketStream {
     websocket: WebSocket,
