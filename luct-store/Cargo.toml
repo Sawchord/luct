@@ -13,7 +13,7 @@ keywords = { workspace = true }
 license = { workspace = true }
 
 [dependencies]
-luct-core = { version = "0.2.2", path = "../luct-core" }
+luct-core = { version = "0.2.3", path = "../luct-core" }
 
 serde = { workspace = true }
 serde_json = { workspace = true }
@@ -34,7 +34,7 @@ tokio = { workspace = true, features = [
 ] }
 
 [dev-dependencies]
-luct-test = { version = "0.2.2", path = "../luct-test" }
+luct-test = { version = "0.2.3", path = "../luct-test" }
 
 tokio = { workspace = true }
 

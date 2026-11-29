@@ -17,6 +17,10 @@
                 {
                     "version": "0.2.2",
                     "update_link": "https://download.luct.dev/downloads/luct-0.2.2.xpi"
+                },
+                {
+                    "version": "0.2.3",
+                    "update_link": "https://download.luct.dev/downloads/luct-0.2.3.xpi"
                 }
             ]
         }
